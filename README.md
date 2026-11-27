@@ -79,7 +79,7 @@ UI 配置为 `resources/onelightbygp.theme.json`，编辑器方案为 `resources
 
 深色主题按版本控制的忽略状态淡化目录图标，使用对应的文字颜色，并保留现有图标形状；普通目录不受影响。Git 忽略和 `.ignore` 插件的忽略状态均支持。项目树扩展在预览启动时编译加载，修改 `src` 中的代码后需要重启预览；配色仍可实时刷新。
 
-忽略项颜色由深色主题 JSON 的 `ui.VersionControl.FileStatus` 中两个状态键直接指定，优先于旧的用户配色副本，避免 Settings Sync 同步旧值后覆盖主题颜色。这里使用十六进制色值，因为 DevKit 不识别文件状态键下的命名颜色引用。调整时同步修改 XML 中的忽略色，以保持兼容。
+文件树中的常用版本控制状态颜色（包含 Git / `.ignore` 忽略项、修改、新增、删除、冲突与被抑制状态）由深色主题 JSON 的 `ui.VersionControl.FileStatus` 直接指定，优先于旧的用户配色副本，避免 Settings Sync 同步旧值后覆盖主题颜色。这里使用十六进制色值，因为 DevKit 不识别文件状态键下的命名颜色引用。调整时同步修改 XML 中的对应 `FILESTATUS_*` 项，以保持兼容。
 
 预览配置、缓存和编译结果都保存在被 Git 忽略的 `.preview/` 中。退出预览 WebStorm（`⌘Q`），或在启动脚本的终端按 `Ctrl+C` 即可停止。JSON/XML 格式错误时保留上次有效预览；修正并保存后会继续更新。详细日志位于 `.preview/log/idea.log`。
 
@@ -340,7 +340,7 @@ Plugin Verifier 检查二进制兼容性，不能替代对配色和界面效果�
 
 ```json
 "Tree": {
-  "foreground": "foregroundInfo",      // 普通文字颜色（#aab4c2）
+  "foreground": "foregroundInfo",      // 普通文字颜色（#99a3b3）
   "selectionBackground": "...",        // 选中文件背景
   "modifiedItemForeground": "...",     // 修改过的文件颜色
   "rowHeight": 20                      // 行高，使用整数

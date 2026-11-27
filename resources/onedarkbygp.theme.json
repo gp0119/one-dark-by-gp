@@ -6,7 +6,7 @@
   "colors": {
     "accentColor": "#456bb0",
     "accentColorDark": "#36548b",
-    "linkColor": "#82b5f5",
+    "linkColor": "#78a9e8",
 
     "editorBackground": "#282f38",
     "panelBackground": "#2b323b",
@@ -22,10 +22,10 @@
     "selectionBackgroundInactive": "#3b4654",
     "selectionBackgroundLight": "#3a4f68",
 
-    "foreground": "#bbc2cf",
-    "foregroundDim": "#a0acbc",
-    "foregroundInfo": "#aab4c2",
-    "foregroundWhite": "#edf2f7",
+    "foreground": "#a9b2c1",
+    "foregroundDim": "#838fa1",
+    "foregroundInfo": "#99a3b3",
+    "foregroundWhite": "#d8e0ea",
 
     "tool-window-bg-inline": "inputBackground",
     "icon-disabled": "foregroundDim",
@@ -38,14 +38,14 @@
     "borderColorDark": "#232a32",
     "separatorColor": "#394350",
 
-    "successColor": "#98c379",
-    "errorColor": "#f08e9b",
+    "successColor": "#8eb874",
+    "errorColor": "#e38592",
     "errorBackground": "#49343f",
-    "warningColor": "#e5c17c",
+    "warningColor": "#d8b675",
     "warningBackground": "#463e30",
-    "matchColor": "#e5c17c",
+    "matchColor": "#d8b675",
 
-    "disabledColor": "#717e8e",
+    "disabledColor": "#647080",
     "transparent": "#00000000"
   },
   "ui": {
@@ -101,8 +101,8 @@
         "endBackground": "accentColor",
         "startBorderColor": "accentColor",
         "endBorderColor": "accentColor",
-        "focusedBorderColor": "linkColor",
-        "focusColor": "linkColor"
+        "focusedBorderColor": "#6d87a5",
+        "focusColor": "#6d87a5"
       }
     },
     "Borders": {
@@ -170,12 +170,12 @@
       "inactiveUnderlineColor": "transparent"
     },
     "FileColor": {
-      "Yellow": "panelBackground",
-      "Green": "#293a24",
+      "Yellow": "#3d392c",
+      "Green": "#293a2b",
       "Blue": "#24354f",
-      "Violet": "#2d1942",
-      "Orange": "#323137",
-      "Rose": "#3d1e2b"
+      "Violet": "#2d2242",
+      "Orange": "#3f3128",
+      "Rose": "#3d242e"
     },
     "GotItTooltip": {
       "foreground": "foreground",
@@ -387,9 +387,24 @@
     },
     "VersionControl": {
       "FileStatus": {
-        "IDEA_FILESTATUS_IGNORED": "#8c8176",
-        "IGNORE.PROJECT_VIEW.IGNORED": "#8c8176",
-        "SUPPRESSED": "#a7dbd8"
+        "ADDED": "#8eb874",
+        "COPIED": "#8eb874",
+        "DELETED": "#d97378",
+        "HIJACKED": "#d6b26f",
+        "IDEA_FILESTATUS_DELETED_FROM_FILE_SYSTEM": "#758090",
+        "IDEA_FILESTATUS_IGNORED": "#857b71",
+        "IDEA_FILESTATUS_MERGED_WITH_BOTH_CONFLICTS": "#e08a64",
+        "IDEA_FILESTATUS_MERGED_WITH_CONFLICTS": "#e08a64",
+        "IDEA_FILESTATUS_MERGED_WITH_PROPERTY_CONFLICTS": "#e08a64",
+        "IGNORE.PROJECT_VIEW.IGNORED": "#857b71",
+        "MERGED": "#b786d9",
+        "MODIFIED": "#73b3ad",
+        "NOT_CHANGED_IMMEDIATE": "#73b3ad",
+        "NOT_CHANGED_RECURSIVE": "#73b3ad",
+        "OBSOLETE": "#d6b26f",
+        "SUPPRESSED": "#84b5b3",
+        "SWITCHED": "#d97378",
+        "UNKNOWN": "#d97378"
       },
       "Log.Commit": {
         "currentBranchBackground": "selectionBackgroundLight",
@@ -417,13 +432,13 @@
     "ColorPalette": {
       "Checkbox.Background.Default.Dark": "#343e49",
       "Checkbox.Border.Default.Dark": "#7f8da1",
-      "Checkbox.Foreground.Selected.Dark": "#edf2f7",
-      "Checkbox.Focus.Wide.Dark": "#82b5f5",
-      "Checkbox.Focus.Thin.Default.Dark": "#82b5f5",
-      "Checkbox.Focus.Thin.Selected.Dark": "#82b5f5",
+      "Checkbox.Foreground.Selected.Dark": "#d8e0ea",
+      "Checkbox.Focus.Wide.Dark": "#78a9e8",
+      "Checkbox.Focus.Thin.Default.Dark": "#78a9e8",
+      "Checkbox.Focus.Thin.Selected.Dark": "#78a9e8",
       "Checkbox.Background.Disabled.Dark": "#2b323b",
       "Checkbox.Border.Disabled.Dark": "#536071",
-      "Checkbox.Foreground.Disabled.Dark": "#717e8e"
+      "Checkbox.Foreground.Disabled.Dark": "#647080"
     }
   }
 }

@@ -8,16 +8,76 @@
       "source": "gp.theme.IgnoredDirectoryDecorator"
     },
     {
+      "key": "VersionControl.FileStatus.ADDED",
+      "description": "Text color for files added to version control."
+    },
+    {
+      "key": "VersionControl.FileStatus.COPIED",
+      "description": "Text color for files copied in version control."
+    },
+    {
+      "key": "VersionControl.FileStatus.DELETED",
+      "description": "Text color for files deleted in version control."
+    },
+    {
+      "key": "VersionControl.FileStatus.HIJACKED",
+      "description": "Text color for hijacked files in version control."
+    },
+    {
+      "key": "VersionControl.FileStatus.IDEA_FILESTATUS_DELETED_FROM_FILE_SYSTEM",
+      "description": "Text color for files deleted from the file system."
+    },
+    {
       "key": "VersionControl.FileStatus.IDEA_FILESTATUS_IGNORED",
       "description": "Text and directory icon color for files ignored by version control."
+    },
+    {
+      "key": "VersionControl.FileStatus.IDEA_FILESTATUS_MERGED_WITH_BOTH_CONFLICTS",
+      "description": "Text color for files with both content and property merge conflicts."
+    },
+    {
+      "key": "VersionControl.FileStatus.IDEA_FILESTATUS_MERGED_WITH_CONFLICTS",
+      "description": "Text color for files merged with conflicts."
+    },
+    {
+      "key": "VersionControl.FileStatus.IDEA_FILESTATUS_MERGED_WITH_PROPERTY_CONFLICTS",
+      "description": "Text color for files merged with property conflicts."
     },
     {
       "key": "VersionControl.FileStatus.IGNORE.PROJECT_VIEW.IGNORED",
       "description": "Text and directory icon color for files ignored by the .ignore plugin."
     },
     {
+      "key": "VersionControl.FileStatus.MERGED",
+      "description": "Text color for merged files in version control."
+    },
+    {
+      "key": "VersionControl.FileStatus.MODIFIED",
+      "description": "Text color for modified files in version control."
+    },
+    {
+      "key": "VersionControl.FileStatus.NOT_CHANGED_IMMEDIATE",
+      "description": "Text color for directories containing immediate modified children."
+    },
+    {
+      "key": "VersionControl.FileStatus.NOT_CHANGED_RECURSIVE",
+      "description": "Text color for directories containing modified descendants."
+    },
+    {
+      "key": "VersionControl.FileStatus.OBSOLETE",
+      "description": "Text color for obsolete files in version control."
+    },
+    {
       "key": "VersionControl.FileStatus.SUPPRESSED",
       "description": "Text color for non-VCS virtual files, including agent conversation tabs and scratch files."
+    },
+    {
+      "key": "VersionControl.FileStatus.SWITCHED",
+      "description": "Text color for switched files in version control."
+    },
+    {
+      "key": "VersionControl.FileStatus.UNKNOWN",
+      "description": "Text color for untracked files in version control."
     }
   ]
 }
